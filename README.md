@@ -77,10 +77,7 @@ scripts/                                 style check, numerical cross-check
 | 𝒜, 𝒮₀, 𝒮, 𝒯 | `ExpType q`, `OneSided q`, `strictIdeal q`, `T q` |
 | 𝒢_τ, ℋ_τ, λ_q | `heatKernel q τ`, `heatKernelInv q τ`, `heatSymbol q` |
 
-## Use of AI
 
-The Lean code was written with Claude (Anthropic) at the direction of the authors. Every proof is checked by
-the Lean kernel.
 
 ## Citation and license
 
