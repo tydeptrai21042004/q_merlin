@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+type: software
+title: "The q-Mellin transform and Beurling algebras on the geometric lattice q^Z: a Lean 4 formalization"
+version: 1.0.0
+date-released: 2026-12-26
+license: Apache-2.0
+authors:
+  - family-names: "Trần"
+    given-names: "Kim Hương"
+    affiliation: "Hanoi University of Science and Technology"
+    email: "Huong.TK220024D@sis.hust.edu.vn"
+  - family-names: "Nguyễn"
+    given-names: "Xuân Thảo"
+    affiliation: "Hanoi University of Science and Technology"
+    email: "thao.nguyenxuan@hust.edu.vn"
+keywords:
+  - "q-Mellin transform"
+  - "Beurling algebra"
+  - "Lean 4"
+  - "Mathlib"

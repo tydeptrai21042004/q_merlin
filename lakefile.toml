@@ -1,0 +1,23 @@
+name = "QMellin"
+version = "1.0.0"
+description = "Formalization of the q-Mellin transform and of Beurling algebras on the lattice q^Z"
+keywords = ["mathematics", "harmonic analysis", "q-calculus", "time scales"]
+license = "Apache-2.0"
+defaultTargets = ["QMellin"]
+testDriver = "QMellinTest"
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "QMellin"
+
+[[lean_lib]]
+name = "QMellinTest"
